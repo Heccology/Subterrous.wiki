@@ -72,4 +72,4 @@ Override overlay textures can be defined in the directory `assets/[material's na
 
 If an override overlay texture is recognized for a specific combination of material and template, it will be used over all.
 
-For example, `assets/dungeonsdelight/textures/tool_cladding/overrides/stained/farmersdelight/knife.png` would be used for when a tool cladding with the stained material from Dungeon's Delight is used on a knife from Farmer's Delight.
+For example, `assets/dungeonsdelight/textures/tool_cladding/overrides/stained/farmersdelight/knife.png` would be used when a tool cladding with the stained material from Dungeon's Delight is used on a knife from Farmer's Delight.

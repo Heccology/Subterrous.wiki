@@ -42,9 +42,7 @@ Asset "pointer" files for materials are located in the directory `assets/[namesp
 - `"definition"` - the namespace and name of the associated material definition
 - `"palette_location"` - the directory of the color palette texture that should be used for this material. typically placed under `textures/tool_cladding/color_palettes/[material].png`
 
-The color palette texture should be a gradient of 5 colors that will be mapped onto each of the template textures, like so:
-
-[insert image]
+The color palette texture should be a gradient of 5 colors that will be mapped onto each of the template textures, [like so](https://github.com/Heccology/Subterrous/blob/main/common/src/main/resources/assets/subterrous/textures/tool_cladding/color_palettes/amethyst.png).
 
 ### Defining overlay template asset locations
 For vanilla tools (swords, pickaxes, axes, etc.) that are already set up to support tool claddings, creating these are most likely not necessary. However, if a specific tool type has a unique shape, or an entirely new tool type is being made to support tool claddings, a new template texture for the cladding overlay will need to be made.
@@ -66,9 +64,7 @@ or:
 - `"tool"` - either an item id or item tag associated with this template texture. These item/s should be ensured to visually match up with the overlay to ensure it looks visually correct.
 - `"template_location"` - the directory of the template texture that should be used for this tool type. typically placed under `textures/tool_cladding/overlay_templates/[material].png`
 
-The overlay template texture should be a grayscale version of the specific elements of the tool texture that should appear cladded (its blade, tip, hilt, etc.) It should be ensured that only the 5 brightness values in the template palette texture are used, or material palettes will not be able to be mapped to it:
-
-[insert image]
+The overlay template texture should be a grayscale version of the specific elements of the tool texture that should appear cladded (its blade, tip, hilt, etc.) It should be ensured that only the 5 brightness values in the template palette texture are used, or material palettes will not be able to be mapped to it, [like so](https://github.com/Heccology/Subterrous/blob/main/common/src/main/resources/assets/subterrous/textures/tool_cladding/overlay_templates/pickaxe.png).
 
 ### Overrides
 
